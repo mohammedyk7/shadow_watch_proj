@@ -1,0 +1,400 @@
+2025-10-21 21:00:42.415 +04:00 [INF] Executed DbCommand (61ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM pg_class AS cls
+JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+WHERE
+        cls.relkind IN ('r', 'v', 'm', 'f', 'p') AND
+        ns.nspname NOT IN ('pg_catalog', 'information_schema') AND
+        -- Exclude tables which are members of PG extensions
+        NOT EXISTS (
+            SELECT 1 FROM pg_depend WHERE
+                classid=(
+                    SELECT cls.oid
+                    FROM pg_class AS cls
+                             JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+                    WHERE relname='pg_class' AND ns.nspname='pg_catalog'
+                ) AND
+                objid=cls.oid AND
+                deptype IN ('e', 'x')
+        )
+2025-10-21 21:00:42.633 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u)
+2025-10-21 21:00:42.673 +04:00 [INF] User profile is available. Using 'C:\Users\Codeline\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 21:00:42.929 +04:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5069: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-10-21 21:05:09.094 +04:00 [INF] Executed DbCommand (63ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM pg_class AS cls
+JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+WHERE
+        cls.relkind IN ('r', 'v', 'm', 'f', 'p') AND
+        ns.nspname NOT IN ('pg_catalog', 'information_schema') AND
+        -- Exclude tables which are members of PG extensions
+        NOT EXISTS (
+            SELECT 1 FROM pg_depend WHERE
+                classid=(
+                    SELECT cls.oid
+                    FROM pg_class AS cls
+                             JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+                    WHERE relname='pg_class' AND ns.nspname='pg_catalog'
+                ) AND
+                objid=cls.oid AND
+                deptype IN ('e', 'x')
+        )
+2025-10-21 21:05:09.327 +04:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u)
+2025-10-21 21:05:09.369 +04:00 [INF] User profile is available. Using 'C:\Users\Codeline\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 21:05:09.590 +04:00 [INF] Now listening on: https://localhost:7064
+2025-10-21 21:05:09.590 +04:00 [INF] Now listening on: http://localhost:5069
+2025-10-21 21:05:09.654 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 21:05:09.654 +04:00 [INF] Hosting environment: Development
+2025-10-21 21:05:09.654 +04:00 [INF] Content root path: C:\Users\Codeline\Desktop\CrimeManagementApi
+2025-10-21 21:05:10.409 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger - null null
+2025-10-21 21:05:10.585 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger - 301 0 null 182.9022ms
+2025-10-21 21:05:10.593 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.html - null null
+2025-10-21 21:05:10.656 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.html - 200 null text/html;charset=utf-8 63.8021ms
+2025-10-21 21:05:10.686 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/swagger-ui.css - null null
+2025-10-21 21:05:10.686 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.css - null null
+2025-10-21 21:05:10.687 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.js - null null
+2025-10-21 21:05:10.687 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/swagger-ui-bundle.js - null null
+2025-10-21 21:05:10.687 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/swagger-ui-standalone-preset.js - null null
+2025-10-21 21:05:10.688 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-21 21:05:10.720 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_vs/browserLink - null null
+2025-10-21 21:05:10.720 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.js - 200 null application/javascript;charset=utf-8 33.4485ms
+2025-10-21 21:05:10.760 +04:00 [INF] Sending file. Request path: '/index.css'. Physical path: 'N/A'
+2025-10-21 21:05:10.760 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.css - 200 202 text/css 74.1355ms
+2025-10-21 21:05:10.762 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - 200 13772 application/javascript; charset=utf-8 74.2532ms
+2025-10-21 21:05:10.785 +04:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-10-21 21:05:10.785 +04:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-10-21 21:05:10.788 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/swagger-ui.css - 200 154948 text/css 102.0155ms
+2025-10-21 21:05:10.788 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/swagger-ui-standalone-preset.js - 200 229223 text/javascript 101.0185ms
+2025-10-21 21:05:10.840 +04:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-10-21 21:05:10.840 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/swagger-ui-bundle.js - 200 1466324 text/javascript 153.4138ms
+2025-10-21 21:05:10.890 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_vs/browserLink - 200 null text/javascript; charset=UTF-8 170.8256ms
+2025-10-21 21:05:11.061 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - null null
+2025-10-21 21:05:11.078 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.7606ms
+2025-10-21 21:05:11.101 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/favicon-32x32.png - null null
+2025-10-21 21:05:11.102 +04:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-10-21 21:05:11.102 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/favicon-32x32.png - 200 628 image/png 1.2041ms
+2025-10-21 21:09:13.857 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/Auth/login - application/json 66
+2025-10-21 21:09:13.988 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.AuthController.Login (CrimeManagementApi)'
+2025-10-21 21:09:14.007 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CrimeManagementApi.Controllers.LoginRequest) on controller CrimeManagementApi.Controllers.AuthController (CrimeManagementApi).
+2025-10-21 21:09:14.173 +04:00 [INF] Executed DbCommand (14ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM "Users" AS u
+WHERE u."Email" = @__email_0
+LIMIT 1
+2025-10-21 21:09:14.684 +04:00 [INF] User admin@shadowwatch.gov logged in successfully
+2025-10-21 21:09:14.689 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-21 21:09:14.694 +04:00 [INF] Executed action CrimeManagementApi.Controllers.AuthController.Login (CrimeManagementApi) in 684.0911ms
+2025-10-21 21:09:14.695 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.AuthController.Login (CrimeManagementApi)'
+2025-10-21 21:09:14.699 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/Auth/login - 200 null application/json; charset=utf-8 843.4449ms
+2025-10-21 21:10:14.769 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.html - null null
+2025-10-21 21:10:14.790 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.html - 200 null text/html;charset=utf-8 20.7957ms
+2025-10-21 21:10:14.815 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-21 21:10:14.816 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.js - null null
+2025-10-21 21:10:14.817 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_vs/browserLink - null null
+2025-10-21 21:10:14.818 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - 200 13772 application/javascript; charset=utf-8 3.6054ms
+2025-10-21 21:10:14.819 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.js - 200 null application/javascript;charset=utf-8 2.6606ms
+2025-10-21 21:10:14.833 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_vs/browserLink - 200 null text/javascript; charset=UTF-8 17.0467ms
+2025-10-21 21:10:15.014 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - null null
+2025-10-21 21:10:15.026 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.1683ms
+2025-10-21 21:12:40.178 +04:00 [INF] Executed DbCommand (68ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM pg_class AS cls
+JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+WHERE
+        cls.relkind IN ('r', 'v', 'm', 'f', 'p') AND
+        ns.nspname NOT IN ('pg_catalog', 'information_schema') AND
+        -- Exclude tables which are members of PG extensions
+        NOT EXISTS (
+            SELECT 1 FROM pg_depend WHERE
+                classid=(
+                    SELECT cls.oid
+                    FROM pg_class AS cls
+                             JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+                    WHERE relname='pg_class' AND ns.nspname='pg_catalog'
+                ) AND
+                objid=cls.oid AND
+                deptype IN ('e', 'x')
+        )
+2025-10-21 21:12:40.395 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u)
+2025-10-21 21:12:40.434 +04:00 [INF] User profile is available. Using 'C:\Users\Codeline\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 21:12:40.607 +04:00 [INF] Now listening on: https://localhost:7064
+2025-10-21 21:12:40.607 +04:00 [INF] Now listening on: http://localhost:5069
+2025-10-21 21:12:40.656 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 21:12:40.656 +04:00 [INF] Hosting environment: Development
+2025-10-21 21:12:40.656 +04:00 [INF] Content root path: C:\Users\Codeline\Desktop\CrimeManagementApi
+2025-10-21 21:12:41.343 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.html - null null
+2025-10-21 21:12:41.502 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.html - 200 null text/html;charset=utf-8 163.22ms
+2025-10-21 21:12:41.525 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_vs/browserLink - null null
+2025-10-21 21:12:41.525 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-21 21:12:41.525 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.js - null null
+2025-10-21 21:12:41.527 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.js - 200 null application/javascript;charset=utf-8 2.398ms
+2025-10-21 21:12:41.549 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - 200 13772 application/javascript; charset=utf-8 24.3039ms
+2025-10-21 21:12:41.583 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.0159ms
+2025-10-21 21:12:41.730 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - null null
+2025-10-21 21:12:41.748 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.9226ms
+2025-10-21 21:12:57.117 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/Auth/login - application/json 66
+2025-10-21 21:12:57.188 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.AuthController.Login (CrimeManagementApi)'
+2025-10-21 21:12:57.205 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CrimeManagementApi.Controllers.LoginRequest) on controller CrimeManagementApi.Controllers.AuthController (CrimeManagementApi).
+2025-10-21 21:12:57.348 +04:00 [INF] Executed DbCommand (14ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM "Users" AS u
+WHERE u."Email" = @__email_0
+LIMIT 1
+2025-10-21 21:12:57.833 +04:00 [INF] User admin@shadowwatch.gov logged in successfully
+2025-10-21 21:12:57.840 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-21 21:12:57.846 +04:00 [INF] Executed action CrimeManagementApi.Controllers.AuthController.Login (CrimeManagementApi) in 637.2013ms
+2025-10-21 21:12:57.846 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.AuthController.Login (CrimeManagementApi)'
+2025-10-21 21:12:57.851 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/Auth/login - 200 null application/json; charset=utf-8 733.8061ms
+2025-10-21 21:13:30.854 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/Case - null null
+2025-10-21 21:13:30.921 +04:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values. (Parameter 'IDX10820: Invalid character found in Base64UrlEncoding. Character: '32', Encoding: '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.')
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.Decode(String input, Int32 offset, Int32 length, Byte[] output)
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.Decode[T](String input, Int32 offset, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(String rawString, Int32 startIndex, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2025-10-21 21:13:30.934 +04:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2025-10-21 21:13:30.934 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CaseController.GetAll (CrimeManagementApi)'
+2025-10-21 21:13:30.938 +04:00 [INF] Route matched with {action = "GetAll", controller = "Case"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller CrimeManagementApi.Controllers.CaseController (CrimeManagementApi).
+2025-10-21 21:13:31.102 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."AuthorizationLevel", c."CaseNumber", c."CaseType", c."CreatedAt", c."CreatedByUserId", c."Description", c."Name", c."Status"
+FROM "Cases" AS c
+2025-10-21 21:13:31.119 +04:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.CaseDTO, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 21:13:31.123 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CaseController.GetAll (CrimeManagementApi) in 184.6247ms
+2025-10-21 21:13:31.123 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CaseController.GetAll (CrimeManagementApi)'
+2025-10-21 21:13:31.123 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/Case - 200 null application/json; charset=utf-8 269.0513ms
+2025-10-21 21:13:51.009 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/Evidence - application/json 132
+2025-10-21 21:13:51.013 +04:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values. (Parameter 'IDX10820: Invalid character found in Base64UrlEncoding. Character: '32', Encoding: '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.')
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.Decode(String input, Int32 offset, Int32 length, Byte[] output)
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.Decode[T](String input, Int32 offset, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(String rawString, Int32 startIndex, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2025-10-21 21:13:51.013 +04:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2025-10-21 21:13:51.013 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.EvidenceController.Add (CrimeManagementApi)'
+2025-10-21 21:13:51.045 +04:00 [INF] Route matched with {action = "Add", controller = "Evidence"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Add(CrimeManagementApi.DTOs.CreateEvidenceDTO) on controller CrimeManagementApi.Controllers.EvidenceController (CrimeManagementApi).
+2025-10-21 21:13:51.218 +04:00 [ERR] Failed executing DbCommand (18ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?', @p4='?' (DbType = Boolean), @p5='?', @p6='?', @p7='?' (DbType = Int64), @p8='?', @p9='?', @p10='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Evidence" ("AddedByUserId", "CaseId", "CreatedAt", "FileUrl", "IsSoftDeleted", "MimeType", "Remarks", "SizeBytes", "TextContent", "Type", "UpdatedAt")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10)
+RETURNING "Id";
+2025-10-21 21:13:51.240 +04:00 [ERR] An exception occurred in the database while saving changes for context type 'CrimeManagementApi.Data.AppDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23503: insert or update on table "Evidence" violates foreign key constraint "FK_Evidence_Cases_CaseId"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23503
+    MessageText: insert or update on table "Evidence" violates foreign key constraint "FK_Evidence_Cases_CaseId"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Evidence
+    ConstraintName: FK_Evidence_Cases_CaseId
+    File: ri_triggers.c
+    Line: 2772
+    Routine: ri_ReportViolation
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23503: insert or update on table "Evidence" violates foreign key constraint "FK_Evidence_Cases_CaseId"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23503
+    MessageText: insert or update on table "Evidence" violates foreign key constraint "FK_Evidence_Cases_CaseId"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Evidence
+    ConstraintName: FK_Evidence_Cases_CaseId
+    File: ri_triggers.c
+    Line: 2772
+    Routine: ri_ReportViolation
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2025-10-21 21:13:51.416 +04:00 [INF] Executed action CrimeManagementApi.Controllers.EvidenceController.Add (CrimeManagementApi) in 370.6932ms
+2025-10-21 21:13:51.418 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.EvidenceController.Add (CrimeManagementApi)'
+2025-10-21 21:13:51.510 +04:00 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23503: insert or update on table "Evidence" violates foreign key constraint "FK_Evidence_Cases_CaseId"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23503
+    MessageText: insert or update on table "Evidence" violates foreign key constraint "FK_Evidence_Cases_CaseId"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: Evidence
+    ConstraintName: FK_Evidence_Cases_CaseId
+    File: ri_triggers.c
+    Line: 2772
+    Routine: ri_ReportViolation
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at CrimeManagementApi.Repositories.GenericRepository`1.SaveAsync() in C:\Users\Codeline\Desktop\CrimeManagementApi\Repositories\GenericRepository.cs:line 27
+   at CrimeManagementApi.Services.EvidenceService.AddAsync(CreateEvidenceDTO dto) in C:\Users\Codeline\Desktop\CrimeManagementApi\Services\EvidenceService.cs:line 37
+   at CrimeManagementApi.Controllers.EvidenceController.Add(CreateEvidenceDTO dto) in C:\Users\Codeline\Desktop\CrimeManagementApi\Controllers\EvidenceController.cs:line 20
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at CrimeManagementApi.Middleware.JwtMiddleware.InvokeAsync(HttpContext context, AppDbContext db) in C:\Users\Codeline\Desktop\CrimeManagementApi\Middleware\JwtMiddleware.cs:line 35
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-10-21 21:13:51.535 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/Evidence - 500 null text/plain; charset=utf-8 526.7116ms
+2025-10-21 21:21:03.473 +04:00 [INF] Executed DbCommand (71ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+FROM pg_class AS cls
+JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+WHERE
+        cls.relkind IN ('r', 'v', 'm', 'f', 'p') AND
+        ns.nspname NOT IN ('pg_catalog', 'information_schema') AND
+        -- Exclude tables which are members of PG extensions
+        NOT EXISTS (
+            SELECT 1 FROM pg_depend WHERE
+                classid=(
+                    SELECT cls.oid
+                    FROM pg_class AS cls
+                             JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+                    WHERE relname='pg_class' AND ns.nspname='pg_catalog'
+                ) AND
+                objid=cls.oid AND
+                deptype IN ('e', 'x')
+        )
+2025-10-21 21:21:03.696 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u)
+2025-10-21 21:21:03.736 +04:00 [INF] User profile is available. Using 'C:\Users\Codeline\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 21:21:03.908 +04:00 [INF] Now listening on: https://localhost:7064
+2025-10-21 21:21:03.909 +04:00 [INF] Now listening on: http://localhost:5069
+2025-10-21 21:21:03.960 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 21:21:03.960 +04:00 [INF] Hosting environment: Development
+2025-10-21 21:21:03.960 +04:00 [INF] Content root path: C:\Users\Codeline\Desktop\CrimeManagementApi
+2025-10-21 21:21:04.360 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.html - null null
+2025-10-21 21:21:04.517 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.html - 200 null text/html;charset=utf-8 162.8436ms
+2025-10-21 21:21:04.538 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_vs/browserLink - null null
+2025-10-21 21:21:04.538 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.js - null null
+2025-10-21 21:21:04.538 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-21 21:21:04.541 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.js - 200 null application/javascript;charset=utf-8 2.6789ms
+2025-10-21 21:21:04.553 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - 200 13772 application/javascript; charset=utf-8 15.6805ms
+2025-10-21 21:21:04.580 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.4192ms
+2025-10-21 21:21:04.665 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - null null
+2025-10-21 21:21:04.681 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.0608ms
+2025-10-21 21:21:24.596 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-21 21:21:24.599 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - 200 13772 application/javascript; charset=utf-8 2.9487ms
+2025-10-21 21:21:24.692 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - null null
+2025-10-21 21:21:24.701 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.6156ms

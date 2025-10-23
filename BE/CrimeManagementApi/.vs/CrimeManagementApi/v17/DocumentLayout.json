@@ -1,0 +1,1547 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\EmailService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\EmailService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\CrimeManagementApi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CrimeManagementApi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\UserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\UserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseAssigneeDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\CaseAssigneeDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\EmailController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\EmailController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IEmailService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\IEmailService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\CaseController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\EvidenceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\EvidenceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Evidence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Evidence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Data\\DbSeeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Data\\DbSeeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\EvidenceService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\EvidenceService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IEvidenceService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\IEvidenceService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\ICaseService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseAssigneeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\CaseAssigneeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\CaseServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseAssigneeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\ICaseAssigneeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Utilities\\PdfGenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Utilities\\PdfGenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Mappings\\DtoToEntityExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Mappings\\DtoToEntityExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\ParticipantDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\ParticipantDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\CaseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\EvidenceDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\EvidenceDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CrimeReportDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\CrimeReportDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Mappings\\AutoMapperProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Mappings\\AutoMapperProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseParticipantDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\CaseParticipantDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Case.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Case.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Enums\\ClearanceLevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Enums\\ClearanceLevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseAssignee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\CaseAssignee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\EmailSettingsDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\EmailSettingsDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Swagger\\FileUploadOperationFilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Swagger\\FileUploadOperationFilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CommentDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\CommentDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\EvidenceRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repositories\\EvidenceRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\EvidenceAuditDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\EvidenceAuditDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\AuditService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\AuditService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\EvidenceAuditLog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\EvidenceAuditLog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\IUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\LongPollingController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\LongPollingController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\LongPollingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\LongPollingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseReportDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\CaseReportDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\DeletionStatusDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\DeletionStatusDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CrimeReportController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\CrimeReportController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\ReportController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\ReportController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseParticipantService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\CaseParticipantService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseParticipantController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\CaseParticipantController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseParticipantService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\ICaseParticipantService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseParticipant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\CaseParticipant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseReportController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\CaseReportController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\ParticipantController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\ParticipantController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\DeletionStatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\DeletionStatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseReport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\CaseReport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ILongPollingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\ILongPollingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\ParticipantService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\ParticipantService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IParticipantService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\IParticipantService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Middleware\\ExceptionMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Middleware\\ExceptionMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\CaseReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\ICaseReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CrimeReport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\CrimeReport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CrimeReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\CrimeReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Middleware\\RateLimitingMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Middleware\\RateLimitingMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IAuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\IAuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseAssigneeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\CaseAssigneeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\AuthDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\AuthDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\CaseRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repositories\\CaseRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CommentController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\CommentController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\GenericRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repositories\\GenericRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IAuditService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\IAuditService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CommentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\CommentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICommentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\ICommentService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseComment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\CaseComment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\ReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\ReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\IReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICrimeReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Interfaces\\ICrimeReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\IEvidenceRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repositories\\Interfaces\\IEvidenceRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\ICaseRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repositories\\Interfaces\\ICaseRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\UserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repositories\\UserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\IUserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repositories\\Interfaces\\IUserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\IGenericRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repositories\\Interfaces\\IGenericRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseCommentDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTOs\\CaseCommentDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\EmailSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\EmailSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Middleware\\JwtMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Middleware\\JwtMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\CrimeManagementApi.csproj.Backup.tmp||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CrimeManagementApi.csproj.Backup.tmp||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-23T05:42:54.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\EmailService.cs",
+              "RelativeToolTip": "Services\\EmailService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwCoAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:16:19.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T14:12:05.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CrimeManagementApi.csproj",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\CrimeManagementApi.csproj",
+              "RelativeDocumentMoniker": "CrimeManagementApi.csproj",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\CrimeManagementApi.csproj",
+              "RelativeToolTip": "CrimeManagementApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T12:48:48.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:42:11.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:04:54.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T14:04:31.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CaseAssigneeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseAssigneeDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CaseAssigneeDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseAssigneeDto.cs",
+              "RelativeToolTip": "DTOs\\CaseAssigneeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:34:52.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmailController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\EmailController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmailController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\EmailController.cs",
+              "RelativeToolTip": "Controllers\\EmailController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:33:45.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:16:05.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CaseController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CaseController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseController.cs",
+              "RelativeToolTip": "Controllers\\CaseController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAIoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:18:26.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EvidenceController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\EvidenceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EvidenceController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\EvidenceController.cs",
+              "RelativeToolTip": "Controllers\\EvidenceController.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAkwO0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:18:52.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Evidence.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Evidence.cs",
+              "RelativeDocumentMoniker": "Models\\Evidence.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Evidence.cs",
+              "RelativeToolTip": "Models\\Evidence.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wCoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:19:30.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "Data\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "Data\\DbSeeder.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAlwCkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:20:45.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EvidenceService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\EvidenceService.cs",
+              "RelativeDocumentMoniker": "Services\\EvidenceService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\EvidenceService.cs",
+              "RelativeToolTip": "Services\\EvidenceService.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAIwNUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:56:42.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IEvidenceService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IEvidenceService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IEvidenceService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IEvidenceService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IEvidenceService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:15:20.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICaseService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICaseService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICaseService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:14:52.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CaseAssigneeService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseAssigneeService.cs",
+              "RelativeDocumentMoniker": "Services\\CaseAssigneeService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseAssigneeService.cs",
+              "RelativeToolTip": "Services\\CaseAssigneeService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAWwDAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T00:27:37.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CaseServices.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseServices.cs",
+              "RelativeDocumentMoniker": "Services\\CaseServices.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseServices.cs",
+              "RelativeToolTip": "Services\\CaseServices.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAewMYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:16:35.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAAAKwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:20:20.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ICaseAssigneeService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseAssigneeService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICaseAssigneeService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseAssigneeService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICaseAssigneeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T00:01:15.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\UserService.cs",
+              "RelativeToolTip": "Services\\UserService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAjwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:15:51.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PdfGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Utilities\\PdfGenerator.cs",
+              "RelativeDocumentMoniker": "Utilities\\PdfGenerator.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Utilities\\PdfGenerator.cs",
+              "RelativeToolTip": "Utilities\\PdfGenerator.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAArwDoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:24:19.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DtoToEntityExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Mappings\\DtoToEntityExtensions.cs",
+              "RelativeDocumentMoniker": "Mappings\\DtoToEntityExtensions.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Mappings\\DtoToEntityExtensions.cs",
+              "RelativeToolTip": "Mappings\\DtoToEntityExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:43:51.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAArwFAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:46:54.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ParticipantDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\ParticipantDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ParticipantDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\ParticipantDto.cs",
+              "RelativeToolTip": "DTOs\\ParticipantDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:09:26.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CaseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CaseDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseDto.cs",
+              "RelativeToolTip": "DTOs\\CaseDto.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:42:39.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EvidenceDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\EvidenceDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EvidenceDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\EvidenceDto.cs",
+              "RelativeToolTip": "DTOs\\EvidenceDto.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAA5wE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:43:07.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CrimeReportDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CrimeReportDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CrimeReportDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CrimeReportDto.cs",
+              "RelativeToolTip": "DTOs\\CrimeReportDto.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAApwEEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:09:02.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Mappings\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "Mappings\\AutoMapperProfile.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Mappings\\AutoMapperProfile.cs",
+              "RelativeToolTip": "Mappings\\AutoMapperProfile.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswCgAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:44:03.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CaseParticipantDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseParticipantDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CaseParticipantDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseParticipantDto.cs",
+              "RelativeToolTip": "DTOs\\CaseParticipantDto.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwBYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:37:49.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwC4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:18:15.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Case.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Case.cs",
+              "RelativeDocumentMoniker": "Models\\Case.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Case.cs",
+              "RelativeToolTip": "Models\\Case.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:19:04.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ClearanceLevel.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Enums\\ClearanceLevel.cs",
+              "RelativeDocumentMoniker": "Models\\Enums\\ClearanceLevel.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Enums\\ClearanceLevel.cs",
+              "RelativeToolTip": "Models\\Enums\\ClearanceLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:06:45.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CaseAssignee.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseAssignee.cs",
+              "RelativeDocumentMoniker": "Models\\CaseAssignee.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseAssignee.cs",
+              "RelativeToolTip": "Models\\CaseAssignee.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwBsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:57:27.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EmailSettingsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\EmailSettingsDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EmailSettingsDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\EmailSettingsDto.cs",
+              "RelativeToolTip": "DTOs\\EmailSettingsDto.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwFgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:46:14.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FileUploadOperationFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Swagger\\FileUploadOperationFilter.cs",
+              "RelativeDocumentMoniker": "Swagger\\FileUploadOperationFilter.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Swagger\\FileUploadOperationFilter.cs",
+              "RelativeToolTip": "Swagger\\FileUploadOperationFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:27:24.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CommentDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CommentDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CommentDto.cs",
+              "RelativeToolTip": "DTOs\\CommentDto.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAYwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:53:46.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EvidenceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\EvidenceRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EvidenceRepository.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\EvidenceRepository.cs",
+              "RelativeToolTip": "Repositories\\EvidenceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:04:02.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EvidenceAuditDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\EvidenceAuditDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EvidenceAuditDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\EvidenceAuditDto.cs",
+              "RelativeToolTip": "DTOs\\EvidenceAuditDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:08:53.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AuditService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\AuditService.cs",
+              "RelativeDocumentMoniker": "Services\\AuditService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\AuditService.cs",
+              "RelativeToolTip": "Services\\AuditService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAkwEkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:23:17.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EvidenceAuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\EvidenceAuditLog.cs",
+              "RelativeDocumentMoniker": "Models\\EvidenceAuditLog.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\EvidenceAuditLog.cs",
+              "RelativeToolTip": "Models\\EvidenceAuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:19:49.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:14:23.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LongPollingController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\LongPollingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LongPollingController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\LongPollingController.cs",
+              "RelativeToolTip": "Controllers\\LongPollingController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAmwFQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:55:31.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "LongPollingService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\LongPollingService.cs",
+              "RelativeDocumentMoniker": "Services\\LongPollingService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\LongPollingService.cs",
+              "RelativeToolTip": "Services\\LongPollingService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:31:15.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CaseReportDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseReportDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CaseReportDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseReportDto.cs",
+              "RelativeToolTip": "DTOs\\CaseReportDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:39:02.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DeletionStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\DeletionStatusDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\DeletionStatusDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\DeletionStatusDto.cs",
+              "RelativeToolTip": "DTOs\\DeletionStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:43:39.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CrimeReportController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CrimeReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CrimeReportController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CrimeReportController.cs",
+              "RelativeToolTip": "Controllers\\CrimeReportController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwEIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:17:03.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "Controllers\\ReportController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:22:47.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CaseParticipantService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseParticipantService.cs",
+              "RelativeDocumentMoniker": "Services\\CaseParticipantService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseParticipantService.cs",
+              "RelativeToolTip": "Services\\CaseParticipantService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T00:12:42.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CaseParticipantController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseParticipantController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CaseParticipantController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseParticipantController.cs",
+              "RelativeToolTip": "Controllers\\CaseParticipantController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T00:14:36.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ICaseParticipantService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseParticipantService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICaseParticipantService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseParticipantService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICaseParticipantService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T00:10:25.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CaseParticipant.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseParticipant.cs",
+              "RelativeDocumentMoniker": "Models\\CaseParticipant.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseParticipant.cs",
+              "RelativeToolTip": "Models\\CaseParticipant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:58:22.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CaseReportController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CaseReportController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseReportController.cs",
+              "RelativeToolTip": "Controllers\\CaseReportController.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAuwKEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T10:22:59.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ParticipantController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\ParticipantController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ParticipantController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\ParticipantController.cs",
+              "RelativeToolTip": "Controllers\\ParticipantController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowEgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T00:15:15.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DeletionStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\DeletionStatus.cs",
+              "RelativeDocumentMoniker": "Models\\DeletionStatus.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\DeletionStatus.cs",
+              "RelativeToolTip": "Models\\DeletionStatus.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAQwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:31:27.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Participant.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Participant.cs",
+              "RelativeDocumentMoniker": "Models\\Participant.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Participant.cs",
+              "RelativeToolTip": "Models\\Participant.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:58:02.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CaseReport.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseReport.cs",
+              "RelativeDocumentMoniker": "Models\\CaseReport.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseReport.cs",
+              "RelativeToolTip": "Models\\CaseReport.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwCEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:58:49.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\Comment.cs",
+              "RelativeToolTip": "Models\\Comment.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAvwDEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:55:46.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ILongPollingService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ILongPollingService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ILongPollingService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ILongPollingService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ILongPollingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:31:04.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ParticipantService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\ParticipantService.cs",
+              "RelativeDocumentMoniker": "Services\\ParticipantService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\ParticipantService.cs",
+              "RelativeToolTip": "Services\\ParticipantService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAQwEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T00:13:28.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IParticipantService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IParticipantService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IParticipantService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IParticipantService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IParticipantService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T00:01:51.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:44:44.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "CaseReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseReportService.cs",
+              "RelativeDocumentMoniker": "Services\\CaseReportService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CaseReportService.cs",
+              "RelativeToolTip": "Services\\CaseReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T10:20:26.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ICaseReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseReportService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICaseReportService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICaseReportService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICaseReportService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwB8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T10:19:57.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "CrimeReport.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CrimeReport.cs",
+              "RelativeDocumentMoniker": "Models\\CrimeReport.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CrimeReport.cs",
+              "RelativeToolTip": "Models\\CrimeReport.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAA6wEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:56:10.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CrimeReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CrimeReportService.cs",
+              "RelativeDocumentMoniker": "Services\\CrimeReportService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CrimeReportService.cs",
+              "RelativeToolTip": "Services\\CrimeReportService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:12:06.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowFIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:17:57.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "RateLimitingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Middleware\\RateLimitingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\RateLimitingMiddleware.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Middleware\\RateLimitingMiddleware.cs",
+              "RelativeToolTip": "Middleware\\RateLimitingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:33:58.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:46:11.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "CaseAssigneeController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseAssigneeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CaseAssigneeController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CaseAssigneeController.cs",
+              "RelativeToolTip": "Controllers\\CaseAssigneeController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowCoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T00:28:18.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvygAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:47:24.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T04:49:08.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "AuthDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\AuthDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\AuthDto.cs",
+              "RelativeToolTip": "DTOs\\AuthDto.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:09:50.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "CaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\CaseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CaseRepository.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\CaseRepository.cs",
+              "RelativeToolTip": "Repositories\\CaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:00:41.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "CommentController.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CommentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CommentController.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Controllers\\CommentController.cs",
+              "RelativeToolTip": "Controllers\\CommentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:33:44.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:45:32.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "IAuditService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IAuditService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IAuditService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IAuditService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IAuditService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:23:05.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "CommentService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CommentService.cs",
+              "RelativeDocumentMoniker": "Services\\CommentService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\CommentService.cs",
+              "RelativeToolTip": "Services\\CommentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:33:30.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ICommentService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICommentService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICommentService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICommentService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICommentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:33:21.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "CaseComment.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseComment.cs",
+              "RelativeDocumentMoniker": "Models\\CaseComment.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\CaseComment.cs",
+              "RelativeToolTip": "Models\\CaseComment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowCUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:32:52.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\ReportService.cs",
+              "RelativeToolTip": "Services\\ReportService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:23:39.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IReportService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IReportService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\IReportService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:23:28.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "ICrimeReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICrimeReportService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICrimeReportService.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Services\\Interfaces\\ICrimeReportService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICrimeReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:11:38.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "IEvidenceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\IEvidenceRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IEvidenceRepository.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\IEvidenceRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IEvidenceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:03:39.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ICaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\ICaseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\ICaseRepository.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\ICaseRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\ICaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:03:24.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:03:51.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:03:03.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:44:54.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "CaseCommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseCommentDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CaseCommentDto.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\DTOs\\CaseCommentDto.cs",
+              "RelativeToolTip": "DTOs\\CaseCommentDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:40:45.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "Models\\EmailSettings.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Models\\EmailSettings.cs",
+              "RelativeToolTip": "Models\\EmailSettings.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvx8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:16:31.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "JwtMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Middleware\\JwtMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\JwtMiddleware.cs",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\Middleware\\JwtMiddleware.cs",
+              "RelativeToolTip": "Middleware\\JwtMiddleware.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:49:22.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "CrimeManagementApi.csproj.Backup.tmp",
+              "DocumentMoniker": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\CrimeManagementApi.csproj.Backup.tmp",
+              "RelativeDocumentMoniker": "CrimeManagementApi.csproj.Backup.tmp",
+              "ToolTip": "C:\\Users\\Codeline\\OneDrive\\Desktop\\BE\\CrimeManagementApi\\CrimeManagementApi.csproj.Backup.tmp",
+              "RelativeToolTip": "CrimeManagementApi.csproj.Backup.tmp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-21T17:51:26.686Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1422,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

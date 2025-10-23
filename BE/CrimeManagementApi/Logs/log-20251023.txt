@@ -1,0 +1,505 @@
+2025-10-23 08:53:11.496 +04:00 [WRN] Entity 'Evidence' has a global query filter defined and is the required end of a relationship with the entity 'EvidenceAuditLog'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2025-10-23 08:53:12.233 +04:00 [INF] Executed DbCommand (90ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-10-23 08:53:12.278 +04:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-23 08:53:12.316 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-10-23 08:53:12.336 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-10-23 08:53:12.342 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-23 08:53:12.361 +04:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-23 08:53:12.571 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM users AS u)
+2025-10-23 08:53:12.638 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 08:53:12.751 +04:00 [INF] User profile is available. Using 'C:\Users\Codeline\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 08:53:13.150 +04:00 [INF] Now listening on: https://localhost:7064
+2025-10-23 08:53:13.152 +04:00 [INF] Now listening on: http://localhost:5069
+2025-10-23 08:53:13.214 +04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-23 08:53:13.216 +04:00 [INF] Hosting environment: Development
+2025-10-23 08:53:13.217 +04:00 [INF] Content root path: C:\Users\Codeline\OneDrive\Desktop\CrimeManagementApi
+2025-10-23 08:53:15.821 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.html - null null
+2025-10-23 08:53:15.821 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-23 08:53:15.860 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - 200 13772 application/javascript; charset=utf-8 49.435ms
+2025-10-23 08:53:15.917 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - null null
+2025-10-23 08:53:16.019 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 101.7798ms
+2025-10-23 08:53:16.042 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.html - 200 null text/html;charset=utf-8 233.3839ms
+2025-10-23 08:53:16.071 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - null null
+2025-10-23 08:53:16.071 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/index.js - null null
+2025-10-23 08:53:16.079 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_framework/aspnetcore-browser-refresh.js - 200 13772 application/javascript; charset=utf-8 8.0293ms
+2025-10-23 08:53:16.084 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/_vs/browserLink - null null
+2025-10-23 08:53:16.086 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/index.js - 200 null application/javascript;charset=utf-8 15.502ms
+2025-10-23 08:53:16.152 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/_vs/browserLink - 200 null text/javascript; charset=UTF-8 68.6299ms
+2025-10-23 08:53:16.206 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - null null
+2025-10-23 08:53:16.275 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 68.6783ms
+2025-10-23 08:55:21.097 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/Auth/login - application/json 62
+2025-10-23 08:55:21.140 +04:00 [INF] CORS policy execution failed.
+2025-10-23 08:55:21.142 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 08:55:21.183 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.AuthController.Login (CrimeManagementApi)'
+2025-10-23 08:55:21.203 +04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CrimeManagementApi.DTOs.LoginDto) on controller CrimeManagementApi.Controllers.AuthController (CrimeManagementApi).
+2025-10-23 08:55:21.244 +04:00 [INF] Login attempt for admin@crimeapi.com
+2025-10-23 08:55:21.411 +04:00 [INF] Executed DbCommand (32ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE lower(u."Email") = @__email_0
+LIMIT 1
+2025-10-23 08:55:21.609 +04:00 [INF] User admin@crimeapi.com logged in successfully.
+2025-10-23 08:55:21.613 +04:00 [INF] User admin@crimeapi.com logged in.
+2025-10-23 08:55:21.619 +04:00 [INF] Executing OkObjectResult, writing value of type 'CrimeManagementApi.DTOs.AuthResponseDto'.
+2025-10-23 08:55:21.631 +04:00 [INF] Executed action CrimeManagementApi.Controllers.AuthController.Login (CrimeManagementApi) in 420.9922ms
+2025-10-23 08:55:21.634 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.AuthController.Login (CrimeManagementApi)'
+2025-10-23 08:55:21.637 +04:00 [INF] HTTP POST /api/Auth/login responded 200 in 523.6626 ms
+2025-10-23 08:55:21.645 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/Auth/login - 200 null application/json; charset=utf-8 548.7504ms
+2025-10-23 08:57:20.030 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/User/register - application/json 161
+2025-10-23 08:57:20.084 +04:00 [INF] CORS policy execution failed.
+2025-10-23 08:57:20.086 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 08:57:20.114 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi)'
+2025-10-23 08:57:20.120 +04:00 [INF] Route matched with {action = "Register", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CrimeManagementApi.DTOs.CreateUserDto) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 08:57:20.283 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__dto_Username_0='?', @__dto_Email_1='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM users AS u
+    WHERE u."Username" = @__dto_Username_0 OR u."Email" = @__dto_Email_1)
+2025-10-23 08:57:20.578 +04:00 [INF] Executed DbCommand (11ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?', @p6='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO users ("ClearanceLevel", "CreatedAt", "Email", "FullName", "PasswordHash", "Role", "Username")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-10-23 08:57:20.622 +04:00 [INF] Admin registered new user: Ahmed77 (Officer)
+2025-10-23 08:57:20.626 +04:00 [INF] Executing CreatedAtActionResult, writing value of type 'CrimeManagementApi.DTOs.UserDto'.
+2025-10-23 08:57:20.650 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi) in 528.4014ms
+2025-10-23 08:57:20.654 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi)'
+2025-10-23 08:57:20.656 +04:00 [INF] HTTP POST /api/User/register responded 201 in 608.3832 ms
+2025-10-23 08:57:20.659 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/User/register - 201 null application/json; charset=utf-8 630.9108ms
+2025-10-23 08:57:38.024 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User/Me - null null
+2025-10-23 08:57:38.058 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetCurrentUser (CrimeManagementApi)'
+2025-10-23 08:57:38.066 +04:00 [INF] Route matched with {action = "GetCurrentUser", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCurrentUser() on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 08:57:38.109 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 08:57:38.122 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType10`5[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 08:57:38.127 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetCurrentUser (CrimeManagementApi) in 57.1564ms
+2025-10-23 08:57:38.129 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetCurrentUser (CrimeManagementApi)'
+2025-10-23 08:57:38.130 +04:00 [INF] HTTP GET /api/User/Me responded 200 in 92.2139 ms
+2025-10-23 08:57:38.133 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User/Me - 200 null application/json; charset=utf-8 108.7994ms
+2025-10-23 08:58:22.702 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=2&page=1&pageSize=10 - null null
+2025-10-23 08:58:22.717 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:58:22.726 +04:00 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 08:58:22.764 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 08:58:22.795 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`5[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.UserDto, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 08:58:22.801 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi) in 71.2654ms
+2025-10-23 08:58:22.803 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:58:22.804 +04:00 [INF] HTTP GET /api/User responded 200 in 89.3791 ms
+2025-10-23 08:58:22.807 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=2&page=1&pageSize=10 - 200 null application/json; charset=utf-8 105.1617ms
+2025-10-23 08:58:52.775 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=10 - null null
+2025-10-23 08:58:52.779 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:58:52.784 +04:00 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 08:58:52.794 +04:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 08:58:52.802 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`5[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.UserDto, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 08:58:52.804 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi) in 16.9773ms
+2025-10-23 08:58:52.806 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:58:52.807 +04:00 [INF] HTTP GET /api/User responded 200 in 28.8195 ms
+2025-10-23 08:58:52.810 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=10 - 200 null application/json; charset=utf-8 35.1046ms
+2025-10-23 08:59:04.729 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=2&pageSize=10 - null null
+2025-10-23 08:59:04.733 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:59:04.735 +04:00 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 08:59:04.741 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 08:59:04.748 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`5[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.UserDto, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 08:59:04.750 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi) in 12.5267ms
+2025-10-23 08:59:04.751 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:59:04.752 +04:00 [INF] HTTP GET /api/User responded 200 in 19.3657 ms
+2025-10-23 08:59:04.754 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=2&pageSize=10 - 200 null application/json; charset=utf-8 25.6673ms
+2025-10-23 08:59:07.443 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=10 - null null
+2025-10-23 08:59:07.447 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:59:07.449 +04:00 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 08:59:07.456 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 08:59:07.466 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`5[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.UserDto, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 08:59:07.468 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi) in 16.6919ms
+2025-10-23 08:59:07.470 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:59:07.471 +04:00 [INF] HTTP GET /api/User responded 200 in 24.1104 ms
+2025-10-23 08:59:07.473 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=10 - 200 null application/json; charset=utf-8 30.8954ms
+2025-10-23 08:59:10.885 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=9 - null null
+2025-10-23 08:59:10.890 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:59:10.892 +04:00 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 08:59:10.905 +04:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 08:59:10.913 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`5[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.UserDto, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 08:59:10.917 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi) in 22.5505ms
+2025-10-23 08:59:10.921 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:59:10.922 +04:00 [INF] HTTP GET /api/User responded 200 in 32.3673 ms
+2025-10-23 08:59:10.925 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=9 - 200 null application/json; charset=utf-8 40.1431ms
+2025-10-23 08:59:14.037 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=5 - null null
+2025-10-23 08:59:14.042 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:59:14.044 +04:00 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 08:59:14.050 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 08:59:14.057 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`5[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.UserDto, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 08:59:14.059 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi) in 13.2656ms
+2025-10-23 08:59:14.061 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:59:14.062 +04:00 [INF] HTTP GET /api/User responded 200 in 20.1856 ms
+2025-10-23 08:59:14.064 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=5 - 200 null application/json; charset=utf-8 27.3209ms
+2025-10-23 08:59:19.030 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=10 - null null
+2025-10-23 08:59:19.035 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:59:19.036 +04:00 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 08:59:19.043 +04:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 08:59:19.050 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`5[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.UserDto, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 08:59:19.052 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi) in 13.8516ms
+2025-10-23 08:59:19.054 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 08:59:19.055 +04:00 [INF] HTTP GET /api/User responded 200 in 20.2593 ms
+2025-10-23 08:59:19.057 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=10 - 200 null application/json; charset=utf-8 27.5486ms
+2025-10-23 08:59:33.071 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User/2 - null null
+2025-10-23 08:59:33.077 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetById (CrimeManagementApi)'
+2025-10-23 08:59:33.086 +04:00 [INF] Route matched with {action = "GetById", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 08:59:33.134 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Id" = @__p_0
+LIMIT 1
+2025-10-23 08:59:33.138 +04:00 [INF] Executing OkObjectResult, writing value of type 'CrimeManagementApi.DTOs.UserDto'.
+2025-10-23 08:59:33.140 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetById (CrimeManagementApi) in 49.6258ms
+2025-10-23 08:59:33.142 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetById (CrimeManagementApi)'
+2025-10-23 08:59:33.143 +04:00 [INF] HTTP GET /api/User/2 responded 200 in 66.2831 ms
+2025-10-23 08:59:33.144 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User/2 - 200 null application/json; charset=utf-8 73.6944ms
+2025-10-23 09:01:30.317 +04:00 [INF] Request starting HTTP/2 PUT https://localhost:7064/api/User/2 - application/json 167
+2025-10-23 09:01:30.352 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:01:30.353 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:01:30.354 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.Update (CrimeManagementApi)'
+2025-10-23 09:01:30.358 +04:00 [INF] Route matched with {action = "Update", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Int32, CrimeManagementApi.DTOs.CreateUserDto) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 09:01:30.370 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Id" = @__p_0
+LIMIT 1
+2025-10-23 09:01:30.570 +04:00 [INF] Executed DbCommand (22ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?', @p6='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE users SET "ClearanceLevel" = @p0, "CreatedAt" = @p1, "Email" = @p2, "FullName" = @p3, "PasswordHash" = @p4, "Role" = @p5, "Username" = @p6
+WHERE "Id" = @p7;
+2025-10-23 09:01:30.576 +04:00 [INF] Executing OkObjectResult, writing value of type 'CrimeManagementApi.DTOs.UserDto'.
+2025-10-23 09:01:30.578 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.Update (CrimeManagementApi) in 217.8094ms
+2025-10-23 09:01:30.580 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.Update (CrimeManagementApi)'
+2025-10-23 09:01:30.581 +04:00 [INF] HTTP PUT /api/User/2 responded 200 in 228.8749 ms
+2025-10-23 09:01:30.582 +04:00 [INF] Request finished HTTP/2 PUT https://localhost:7064/api/User/2 - 200 null application/json; charset=utf-8 265.0477ms
+2025-10-23 09:01:37.841 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=10 - null null
+2025-10-23 09:01:37.846 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 09:01:37.850 +04:00 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 09:01:37.858 +04:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 09:01:37.866 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`5[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.UserDto, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 09:01:37.868 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi) in 14.961ms
+2025-10-23 09:01:37.870 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 09:01:37.871 +04:00 [INF] HTTP GET /api/User responded 200 in 25.6743 ms
+2025-10-23 09:01:37.873 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User?role=Officer&clearanceLevel=Medium&page=1&pageSize=10 - 200 null application/json; charset=utf-8 32.9972ms
+2025-10-23 09:01:47.835 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User?role=Investigator&clearanceLevel=High&page=1&pageSize=10 - null null
+2025-10-23 09:01:47.842 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 09:01:47.844 +04:00 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.String, System.String, Int32, Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 09:01:47.852 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+2025-10-23 09:01:47.860 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`5[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.UserDto, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 09:01:47.864 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi) in 16.4903ms
+2025-10-23 09:01:47.868 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetAll (CrimeManagementApi)'
+2025-10-23 09:01:47.869 +04:00 [INF] HTTP GET /api/User responded 200 in 28.0143 ms
+2025-10-23 09:01:47.873 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User?role=Investigator&clearanceLevel=High&page=1&pageSize=10 - 200 null application/json; charset=utf-8 38.5442ms
+2025-10-23 09:02:05.820 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/User/register - application/json 161
+2025-10-23 09:02:05.825 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:02:05.826 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:02:05.828 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi)'
+2025-10-23 09:02:05.830 +04:00 [INF] Route matched with {action = "Register", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CrimeManagementApi.DTOs.CreateUserDto) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 09:02:05.842 +04:00 [INF] Executed DbCommand (4ms) [Parameters=[@__dto_Username_0='?', @__dto_Email_1='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM users AS u
+    WHERE u."Username" = @__dto_Username_0 OR u."Email" = @__dto_Email_1)
+2025-10-23 09:02:06.021 +04:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?', @p6='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO users ("ClearanceLevel", "CreatedAt", "Email", "FullName", "PasswordHash", "Role", "Username")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-10-23 09:02:06.025 +04:00 [INF] Admin registered new user: Ahmed77 (Officer)
+2025-10-23 09:02:06.027 +04:00 [INF] Executing CreatedAtActionResult, writing value of type 'CrimeManagementApi.DTOs.UserDto'.
+2025-10-23 09:02:06.028 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi) in 194.1996ms
+2025-10-23 09:02:06.030 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi)'
+2025-10-23 09:02:06.031 +04:00 [INF] HTTP POST /api/User/register responded 201 in 206.6474 ms
+2025-10-23 09:02:06.033 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/User/register - 201 null application/json; charset=utf-8 213.4885ms
+2025-10-23 09:02:48.647 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/User/register - application/json 164
+2025-10-23 09:02:48.659 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:02:48.660 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:02:48.662 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi)'
+2025-10-23 09:02:48.664 +04:00 [INF] Route matched with {action = "Register", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CrimeManagementApi.DTOs.CreateUserDto) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 09:02:48.670 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__dto_Username_0='?', @__dto_Email_1='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM users AS u
+    WHERE u."Username" = @__dto_Username_0 OR u."Email" = @__dto_Email_1)
+2025-10-23 09:02:48.683 +04:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2025-10-23 09:02:48.684 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi) in 18.3832ms
+2025-10-23 09:02:48.685 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi)'
+2025-10-23 09:02:48.686 +04:00 [INF] HTTP POST /api/User/register responded 400 in 27.1060 ms
+2025-10-23 09:02:48.688 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/User/register - 400 null text/plain; charset=utf-8 41.8033ms
+2025-10-23 09:02:59.484 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/User/register - application/json 161
+2025-10-23 09:02:59.489 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:02:59.495 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:02:59.501 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi)'
+2025-10-23 09:02:59.503 +04:00 [INF] Route matched with {action = "Register", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CrimeManagementApi.DTOs.CreateUserDto) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 09:02:59.515 +04:00 [INF] Executed DbCommand (4ms) [Parameters=[@__dto_Username_0='?', @__dto_Email_1='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM users AS u
+    WHERE u."Username" = @__dto_Username_0 OR u."Email" = @__dto_Email_1)
+2025-10-23 09:02:59.520 +04:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2025-10-23 09:02:59.521 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi) in 13.4547ms
+2025-10-23 09:02:59.523 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi)'
+2025-10-23 09:02:59.526 +04:00 [INF] HTTP POST /api/User/register responded 400 in 37.4636 ms
+2025-10-23 09:02:59.528 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/User/register - 400 null text/plain; charset=utf-8 44.5199ms
+2025-10-23 09:03:07.084 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/User/register - application/json 161
+2025-10-23 09:03:07.089 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:03:07.093 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:03:07.095 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi)'
+2025-10-23 09:03:07.097 +04:00 [INF] Route matched with {action = "Register", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(CrimeManagementApi.DTOs.CreateUserDto) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 09:03:07.104 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__dto_Username_0='?', @__dto_Email_1='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM users AS u
+    WHERE u."Username" = @__dto_Username_0 OR u."Email" = @__dto_Email_1)
+2025-10-23 09:03:07.110 +04:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2025-10-23 09:03:07.112 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi) in 11.535ms
+2025-10-23 09:03:07.113 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.Register (CrimeManagementApi)'
+2025-10-23 09:03:07.114 +04:00 [INF] HTTP POST /api/User/register responded 400 in 26.4404 ms
+2025-10-23 09:03:07.116 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/User/register - 400 null text/plain; charset=utf-8 32.0257ms
+2025-10-23 09:04:06.248 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User/2 - null null
+2025-10-23 09:04:06.262 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetById (CrimeManagementApi)'
+2025-10-23 09:04:06.267 +04:00 [INF] Route matched with {action = "GetById", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 09:04:06.302 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Id" = @__p_0
+LIMIT 1
+2025-10-23 09:04:06.305 +04:00 [INF] Executing OkObjectResult, writing value of type 'CrimeManagementApi.DTOs.UserDto'.
+2025-10-23 09:04:06.306 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetById (CrimeManagementApi) in 34.7868ms
+2025-10-23 09:04:06.308 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetById (CrimeManagementApi)'
+2025-10-23 09:04:06.309 +04:00 [INF] HTTP GET /api/User/2 responded 200 in 48.1933 ms
+2025-10-23 09:04:06.311 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User/2 - 200 null application/json; charset=utf-8 63.6169ms
+2025-10-23 09:04:08.118 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/User/3 - null null
+2025-10-23 09:04:08.123 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.UserController.GetById (CrimeManagementApi)'
+2025-10-23 09:04:08.125 +04:00 [INF] Route matched with {action = "GetById", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(Int32) on controller CrimeManagementApi.Controllers.UserController (CrimeManagementApi).
+2025-10-23 09:04:08.134 +04:00 [INF] Executed DbCommand (5ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Id" = @__p_0
+LIMIT 1
+2025-10-23 09:04:08.138 +04:00 [INF] Executing OkObjectResult, writing value of type 'CrimeManagementApi.DTOs.UserDto'.
+2025-10-23 09:04:08.141 +04:00 [INF] Executed action CrimeManagementApi.Controllers.UserController.GetById (CrimeManagementApi) in 13.7053ms
+2025-10-23 09:04:08.144 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.UserController.GetById (CrimeManagementApi)'
+2025-10-23 09:04:08.146 +04:00 [INF] HTTP GET /api/User/3 responded 200 in 23.9313 ms
+2025-10-23 09:04:08.149 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/User/3 - 200 null application/json; charset=utf-8 31.7776ms
+2025-10-23 09:05:37.370 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/CrimeReport - application/json 271
+2025-10-23 09:05:37.385 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:05:37.387 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:05:37.390 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:05:37.398 +04:00 [INF] Route matched with {action = "CreateByUser", controller = "CrimeReport"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateByUser(CrimeManagementApi.DTOs.CreateCrimeReportDto) on controller CrimeManagementApi.Controllers.CrimeReportController (CrimeManagementApi).
+2025-10-23 09:05:37.478 +04:00 [INF] Executed DbCommand (17ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Decimal), @p3='?' (DbType = Decimal), @p4='?' (DbType = DateTime), @p5='?' (DbType = Int32), @p6='?', @p7='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO crime_reports ("AreaCity", "Description", "Latitude", "Longitude", "ReportDateTime", "ReportedByUserId", "Status", "Title")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)
+RETURNING "Id";
+2025-10-23 09:05:37.500 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" IN ('Admin', 'Investigator')
+2025-10-23 09:05:44.793 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" = 'Citizen'
+2025-10-23 09:05:44.801 +04:00 [INF] Executing CreatedAtActionResult, writing value of type 'CrimeManagementApi.DTOs.CrimeReportDto'.
+2025-10-23 09:05:44.807 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi) in 7405.5955ms
+2025-10-23 09:05:44.809 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:05:44.811 +04:00 [INF] HTTP POST /api/CrimeReport responded 201 in 7426.0555 ms
+2025-10-23 09:05:44.812 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/CrimeReport - 201 null application/json; charset=utf-8 7442.3157ms
+2025-10-23 09:06:09.560 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/CrimeReport - application/json 251
+2025-10-23 09:06:09.571 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:06:09.572 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:06:09.573 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:06:09.574 +04:00 [INF] Route matched with {action = "CreateByUser", controller = "CrimeReport"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateByUser(CrimeManagementApi.DTOs.CreateCrimeReportDto) on controller CrimeManagementApi.Controllers.CrimeReportController (CrimeManagementApi).
+2025-10-23 09:06:09.590 +04:00 [INF] Executed DbCommand (11ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Decimal), @p3='?' (DbType = Decimal), @p4='?' (DbType = DateTime), @p5='?' (DbType = Int32), @p6='?', @p7='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO crime_reports ("AreaCity", "Description", "Latitude", "Longitude", "ReportDateTime", "ReportedByUserId", "Status", "Title")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)
+RETURNING "Id";
+2025-10-23 09:06:09.595 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" IN ('Admin', 'Investigator')
+2025-10-23 09:06:14.692 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" = 'Citizen'
+2025-10-23 09:06:14.697 +04:00 [INF] Executing CreatedAtActionResult, writing value of type 'CrimeManagementApi.DTOs.CrimeReportDto'.
+2025-10-23 09:06:14.698 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi) in 5121.8035ms
+2025-10-23 09:06:14.699 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:06:14.701 +04:00 [INF] HTTP POST /api/CrimeReport responded 201 in 5130.0484 ms
+2025-10-23 09:06:14.702 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/CrimeReport - 201 null application/json; charset=utf-8 5142.6969ms
+2025-10-23 09:08:05.787 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/CrimeReport - application/json 2791
+2025-10-23 09:08:05.805 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:08:05.807 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:08:05.811 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:08:05.814 +04:00 [INF] Route matched with {action = "CreateByUser", controller = "CrimeReport"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateByUser(CrimeManagementApi.DTOs.CreateCrimeReportDto) on controller CrimeManagementApi.Controllers.CrimeReportController (CrimeManagementApi).
+2025-10-23 09:08:05.845 +04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-23 09:08:05.859 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi) in 42.0655ms
+2025-10-23 09:08:05.862 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:08:05.863 +04:00 [INF] HTTP POST /api/CrimeReport responded 400 in 58.7653 ms
+2025-10-23 09:08:05.864 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/CrimeReport - 400 null application/problem+json; charset=utf-8 77.4675ms
+2025-10-23 09:08:19.611 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/CrimeReport - application/json 282
+2025-10-23 09:08:19.615 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:08:19.616 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:08:19.617 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:08:19.620 +04:00 [INF] Route matched with {action = "CreateByUser", controller = "CrimeReport"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateByUser(CrimeManagementApi.DTOs.CreateCrimeReportDto) on controller CrimeManagementApi.Controllers.CrimeReportController (CrimeManagementApi).
+2025-10-23 09:08:19.626 +04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-23 09:08:19.629 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi) in 6.3545ms
+2025-10-23 09:08:19.632 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:08:19.633 +04:00 [INF] HTTP POST /api/CrimeReport responded 400 in 18.6103 ms
+2025-10-23 09:08:19.636 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/CrimeReport - 400 null application/problem+json; charset=utf-8 26.4173ms
+2025-10-23 09:08:35.395 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/CrimeReport - application/json 277
+2025-10-23 09:08:35.402 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:08:35.403 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:08:35.406 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:08:35.408 +04:00 [INF] Route matched with {action = "CreateByUser", controller = "CrimeReport"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateByUser(CrimeManagementApi.DTOs.CreateCrimeReportDto) on controller CrimeManagementApi.Controllers.CrimeReportController (CrimeManagementApi).
+2025-10-23 09:08:35.421 +04:00 [INF] Executed DbCommand (8ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Decimal), @p3='?' (DbType = Decimal), @p4='?' (DbType = DateTime), @p5='?' (DbType = Int32), @p6='?', @p7='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO crime_reports ("AreaCity", "Description", "Latitude", "Longitude", "ReportDateTime", "ReportedByUserId", "Status", "Title")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)
+RETURNING "Id";
+2025-10-23 09:08:35.426 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" IN ('Admin', 'Investigator')
+2025-10-23 09:08:43.928 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" = 'Citizen'
+2025-10-23 09:08:43.930 +04:00 [INF] Executing CreatedAtActionResult, writing value of type 'CrimeManagementApi.DTOs.CrimeReportDto'.
+2025-10-23 09:08:43.932 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi) in 8520.8844ms
+2025-10-23 09:08:43.933 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:08:43.935 +04:00 [INF] HTTP POST /api/CrimeReport responded 201 in 8533.2396 ms
+2025-10-23 09:08:43.936 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/CrimeReport - 201 null application/json; charset=utf-8 8542.047ms
+2025-10-23 09:08:51.797 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/CrimeReport - application/json 282
+2025-10-23 09:08:51.803 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:08:51.805 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:08:51.807 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:08:51.809 +04:00 [INF] Route matched with {action = "CreateByUser", controller = "CrimeReport"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateByUser(CrimeManagementApi.DTOs.CreateCrimeReportDto) on controller CrimeManagementApi.Controllers.CrimeReportController (CrimeManagementApi).
+2025-10-23 09:08:51.822 +04:00 [INF] Executed DbCommand (9ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Decimal), @p3='?' (DbType = Decimal), @p4='?' (DbType = DateTime), @p5='?' (DbType = Int32), @p6='?', @p7='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO crime_reports ("AreaCity", "Description", "Latitude", "Longitude", "ReportDateTime", "ReportedByUserId", "Status", "Title")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)
+RETURNING "Id";
+2025-10-23 09:08:51.827 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" IN ('Admin', 'Investigator')
+2025-10-23 09:08:56.971 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" = 'Citizen'
+2025-10-23 09:08:56.974 +04:00 [INF] Executing CreatedAtActionResult, writing value of type 'CrimeManagementApi.DTOs.CrimeReportDto'.
+2025-10-23 09:08:56.976 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi) in 5164.1536ms
+2025-10-23 09:08:56.978 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:08:56.979 +04:00 [INF] HTTP POST /api/CrimeReport responded 201 in 5175.8080 ms
+2025-10-23 09:08:56.981 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/CrimeReport - 201 null application/json; charset=utf-8 5184.293ms
+2025-10-23 09:09:10.229 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/CrimeReport - application/json 259
+2025-10-23 09:09:10.233 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:09:10.234 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:09:10.235 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:09:10.241 +04:00 [INF] Route matched with {action = "CreateByUser", controller = "CrimeReport"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateByUser(CrimeManagementApi.DTOs.CreateCrimeReportDto) on controller CrimeManagementApi.Controllers.CrimeReportController (CrimeManagementApi).
+2025-10-23 09:09:10.269 +04:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Decimal), @p3='?' (DbType = Decimal), @p4='?' (DbType = DateTime), @p5='?' (DbType = Int32), @p6='?', @p7='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO crime_reports ("AreaCity", "Description", "Latitude", "Longitude", "ReportDateTime", "ReportedByUserId", "Status", "Title")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)
+RETURNING "Id";
+2025-10-23 09:09:10.274 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" IN ('Admin', 'Investigator')
+2025-10-23 09:09:18.923 +04:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" = 'Citizen'
+2025-10-23 09:09:18.936 +04:00 [INF] Executing CreatedAtActionResult, writing value of type 'CrimeManagementApi.DTOs.CrimeReportDto'.
+2025-10-23 09:09:18.937 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi) in 8692.829ms
+2025-10-23 09:09:18.939 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:09:18.941 +04:00 [INF] HTTP POST /api/CrimeReport responded 201 in 8707.6048 ms
+2025-10-23 09:09:18.944 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/CrimeReport - 201 null application/json; charset=utf-8 8716.2351ms
+2025-10-23 09:09:45.284 +04:00 [INF] Request starting HTTP/2 POST https://localhost:7064/api/CrimeReport - application/json 302
+2025-10-23 09:09:45.300 +04:00 [INF] CORS policy execution failed.
+2025-10-23 09:09:45.302 +04:00 [INF] Request origin https://localhost:7064 does not have permission to access the resource.
+2025-10-23 09:09:45.303 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:09:45.307 +04:00 [INF] Route matched with {action = "CreateByUser", controller = "CrimeReport"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateByUser(CrimeManagementApi.DTOs.CreateCrimeReportDto) on controller CrimeManagementApi.Controllers.CrimeReportController (CrimeManagementApi).
+2025-10-23 09:09:45.335 +04:00 [INF] Executed DbCommand (20ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Decimal), @p3='?' (DbType = Decimal), @p4='?' (DbType = DateTime), @p5='?' (DbType = Int32), @p6='?', @p7='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO crime_reports ("AreaCity", "Description", "Latitude", "Longitude", "ReportDateTime", "ReportedByUserId", "Status", "Title")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)
+RETURNING "Id";
+2025-10-23 09:09:45.340 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" IN ('Admin', 'Investigator')
+2025-10-23 09:09:50.669 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."ClearanceLevel", u."CreatedAt", u."Email", u."FullName", u."PasswordHash", u."Role", u."Username"
+FROM users AS u
+WHERE u."Role" = 'Citizen'
+2025-10-23 09:09:50.672 +04:00 [INF] Executing CreatedAtActionResult, writing value of type 'CrimeManagementApi.DTOs.CrimeReportDto'.
+2025-10-23 09:09:50.674 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi) in 5362.6029ms
+2025-10-23 09:09:50.676 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CrimeReportController.CreateByUser (CrimeManagementApi)'
+2025-10-23 09:09:50.677 +04:00 [INF] HTTP POST /api/CrimeReport responded 201 in 5377.2184 ms
+2025-10-23 09:09:50.680 +04:00 [INF] Request finished HTTP/2 POST https://localhost:7064/api/CrimeReport - 201 null application/json; charset=utf-8 5397.1054ms
+2025-10-23 09:09:56.221 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/CrimeReport - null null
+2025-10-23 09:09:56.225 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CrimeReportController.GetAll (CrimeManagementApi)'
+2025-10-23 09:09:56.234 +04:00 [INF] Route matched with {action = "GetAll", controller = "CrimeReport"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller CrimeManagementApi.Controllers.CrimeReportController (CrimeManagementApi).
+2025-10-23 09:09:56.254 +04:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."AreaCity", c."Description", c."Latitude", c."Longitude", c."ReportDateTime", c."ReportedByUserId", c."Status", c."Title"
+FROM crime_reports AS c
+ORDER BY c."ReportDateTime" DESC
+2025-10-23 09:09:56.270 +04:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[CrimeManagementApi.DTOs.CrimeReportDto, CrimeManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-23 09:09:56.272 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CrimeReportController.GetAll (CrimeManagementApi) in 34.9331ms
+2025-10-23 09:09:56.274 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CrimeReportController.GetAll (CrimeManagementApi)'
+2025-10-23 09:09:56.276 +04:00 [INF] HTTP GET /api/CrimeReport responded 200 in 50.9989 ms
+2025-10-23 09:09:56.278 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/CrimeReport - 200 null application/json; charset=utf-8 57.7353ms
+2025-10-23 09:10:08.567 +04:00 [INF] Request starting HTTP/2 GET https://localhost:7064/api/CrimeReport/status/1 - null null
+2025-10-23 09:10:08.574 +04:00 [INF] Executing endpoint 'CrimeManagementApi.Controllers.CrimeReportController.GetStatus (CrimeManagementApi)'
+2025-10-23 09:10:08.584 +04:00 [INF] Route matched with {action = "GetStatus", controller = "CrimeReport"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStatus(Int32) on controller CrimeManagementApi.Controllers.CrimeReportController (CrimeManagementApi).
+2025-10-23 09:10:08.605 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."AreaCity", c."Description", c."Latitude", c."Longitude", c."ReportDateTime", c."ReportedByUserId", c."Status", c."Title"
+FROM crime_reports AS c
+WHERE c."Id" = @__p_0
+LIMIT 1
+2025-10-23 09:10:08.614 +04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType6`2[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-23 09:10:08.618 +04:00 [INF] Executed action CrimeManagementApi.Controllers.CrimeReportController.GetStatus (CrimeManagementApi) in 29.0305ms
+2025-10-23 09:10:08.620 +04:00 [INF] Executed endpoint 'CrimeManagementApi.Controllers.CrimeReportController.GetStatus (CrimeManagementApi)'
+2025-10-23 09:10:08.621 +04:00 [INF] HTTP GET /api/CrimeReport/status/1 responded 200 in 48.3251 ms
+2025-10-23 09:10:08.623 +04:00 [INF] Request finished HTTP/2 GET https://localhost:7064/api/CrimeReport/status/1 - 200 null application/json; charset=utf-8 56.8315ms
