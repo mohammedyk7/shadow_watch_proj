@@ -1,0 +1,53 @@
+{
+  "ContentRoots": [
+    "C:\\app\\wwwroot\\"
+  ],
+  "Root": {
+    "Children": {
+      "uploads": {
+        "Children": {
+          "evidence": {
+            "Children": {
+              "486b5a78-682a-42ec-aace-68d3957f4b3a_image.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 0,
+                  "SubPath": "uploads/evidence/486b5a78-682a-42ec-aace-68d3957f4b3a_image.png"
+                },
+                "Patterns": null
+              },
+              "4d46483f-43f5-4761-ad7b-f3278125adc5_image.png": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 0,
+                  "SubPath": "uploads/evidence/4d46483f-43f5-4761-ad7b-f3278125adc5_image.png"
+                },
+                "Patterns": null
+              },
+              "dd00737e-a7af-4f37-80a5-7a0c0ff9dc32_ferrari-e-suv-2-copy-680287cac36b2.avif": {
+                "Children": null,
+                "Asset": {
+                  "ContentRootIndex": 0,
+                  "SubPath": "uploads/evidence/dd00737e-a7af-4f37-80a5-7a0c0ff9dc32_ferrari-e-suv-2-copy-680287cac36b2.avif"
+                },
+                "Patterns": null
+              }
+            },
+            "Asset": null,
+            "Patterns": null
+          }
+        },
+        "Asset": null,
+        "Patterns": null
+      }
+    },
+    "Asset": null,
+    "Patterns": [
+      {
+        "ContentRootIndex": 0,
+        "Pattern": "**",
+        "Depth": 0
+      }
+    ]
+  }
+}

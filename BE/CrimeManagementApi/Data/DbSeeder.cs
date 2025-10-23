@@ -1,6 +1,7 @@
 ﻿using BCrypt.Net;
 using CrimeManagementApi.Models;
 using Microsoft.EntityFrameworkCore;
+using System;
 
 namespace CrimeManagementApi.Data
 {
@@ -11,31 +12,30 @@ namespace CrimeManagementApi.Data
     {
         public static async Task SeedAsync(AppDbContext context)
         {
+            Console.WriteLine("============================================");
+            Console.WriteLine("🔹 Starting database seeding...");
+
             try
             {
+
                 // ======================================================
-                // 🔹 Apply all pending migrations (creates tables safely)
+                // 🔹 Apply pending migrations (creates tables)
                 // ======================================================
                 await context.Database.MigrateAsync();
+                Console.WriteLine(" Database migrations applied successfully.");
 
                 // ======================================================
-                // 🔹 Check if Users table already contains data
+                // 🔹 Check if admin user already exists
                 // ======================================================
-                if (await context.Users.AnyAsync())
-                    return; //  Already seeded, skip
+                var adminEmail = "admin@crimeapi.com";
+                var adminExists = await context.Users.AnyAsync(u => u.Email == adminEmail);
 
-                // ======================================================
-                // 🔹 Create default Admin user
-                // ======================================================
-                // ======================================================
-                // 🔹 Create or verify default Admin user
-                // ======================================================
-                if (!await context.Users.AnyAsync(u => u.Email == "admin@crimeapi.com"))
+                if (!adminExists)
                 {
                     var admin = new User
                     {
                         Username = "admin",
-                        Email = "admin@crimeapi.com",
+                        Email = adminEmail,
                         FullName = "System Administrator",
                         Role = "Admin",
                         ClearanceLevel = Models.Enums.ClearanceLevel.Critical,
@@ -43,26 +43,24 @@ namespace CrimeManagementApi.Data
                         CreatedAt = DateTime.UtcNow
                     };
 
-                    context.Users.Add(admin);
+                    await context.Users.AddAsync(admin);
                     await context.SaveChangesAsync();
-                    Console.WriteLine(" Default admin user created successfully.");
+
+                    Console.WriteLine($" Default admin user created: {admin.Email}");
                 }
                 else
                 {
-                    Console.WriteLine(" Admin user already exists — skipping seeding.");
+                    Console.WriteLine($" Admin user already exists ({adminEmail}) — skipping seeding.");
                 }
 
-
-                // ======================================================
-                // 🔹 Insert and Save
-                // ======================================================
-                
-
-                Console.WriteLine(" Database seeded successfully with default Admin user.");
+                Console.WriteLine(" Database seeding completed successfully.");
+                Console.WriteLine("============================================");
             }
             catch (Exception ex)
             {
-                Console.WriteLine($" Database seeding failed: {ex.Message}");
+                Console.WriteLine(" Database seeding failed!");
+                Console.WriteLine($"Error: {ex.Message}");
+                Console.WriteLine("============================================");
                 throw;
             }
         }
